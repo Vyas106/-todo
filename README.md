@@ -87,10 +87,3 @@ The frontend will start at `http://localhost:5173` (or the port shown in your te
 | GET | `/api/tasks/:projId` | Get tasks for a project | Yes |
 | POST | `/api/tasks` | Create a new task | Yes |
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
